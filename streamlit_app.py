@@ -12,8 +12,7 @@ st.set_page_config(
     layout="wide"
 )
 
-MODEL_PATH = Path(__file__).parent / "pill_yolov8n_fresh_combined_best.pt"
-
+MODEL_PATH = Path(__file__).parent / "best (1).pt"
 DISPLAY_NAMES = {
     "rtg_omega3": "종근당건강 20,100 초임계 알티지 오메가3",
     "river_shield": "종근당건강 리버쉴드",
